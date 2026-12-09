@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "katapult-dns",
+  "access_provider_type": "katapult-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "katapult-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.katapult-dns.name",
+  "description": "ACME DNS-01 via Katapult."
+}

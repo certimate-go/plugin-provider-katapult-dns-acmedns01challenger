@@ -1,0 +1,6 @@
+{
+  "plugin.katapult-dns.name": "Katapult",
+  "plugin.katapult-dns.description": "通过 Katapult 完成 ACME DNS-01 验证。",
+  "plugin.katapult-dns.access.apiKey": "API 密钥",
+  "plugin.katapult-dns.config.httpTimeout": "HTTP 超时"
+}

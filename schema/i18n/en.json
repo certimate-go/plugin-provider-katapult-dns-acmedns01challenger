@@ -1,0 +1,6 @@
+{
+  "plugin.katapult-dns.name": "Katapult",
+  "plugin.katapult-dns.description": "ACME DNS-01 via Katapult.",
+  "plugin.katapult-dns.access.apiKey": "API key",
+  "plugin.katapult-dns.config.httpTimeout": "API request timeout in seconds"
+}
